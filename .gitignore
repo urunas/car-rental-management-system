@@ -1,0 +1,16 @@
+.DS_Store
+
+# SQLite transient files
+*.db-journal
+*.sqlite-journal
+*.sqlite3-journal
+*.db-wal
+*.sqlite-wal
+*.sqlite3-wal
+*.db-shm
+*.sqlite-shm
+*.sqlite3-shm
+
+# Local editor files
+*.swp
+*.swo
